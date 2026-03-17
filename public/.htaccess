@@ -1,0 +1,9 @@
+# Activer le module de réécriture
+RewriteEngine On
+
+# Si le fichier ou dossier demandé existe, on le laisse passer
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Sinon, on redirige tout vers index.php
+RewriteRule ^ index.php [L]
